@@ -26,7 +26,7 @@ jobs:
         run: |
           curl -sS --fail -X POST "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendMessage" \
             -d chat_id="${TELEGRAM_CHAT_ID}" \
-            -d text="✅ Bot is connected. Crypto scanner is running."
+            -d text="✅ Bot is connected. Scanner running on KuCoin."
 
       - uses: actions/setup-python@v5
         with:
@@ -38,6 +38,8 @@ jobs:
       - name: Run scanner
         env:
           RUN_ONCE: "1"
+          EXCHANGE: "kucoin"
+          SYMBOLS: "BTC/USDT,ETH/USDT,SOL/USDT,XRP/USDT"
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python crypto_alert_agent.py
