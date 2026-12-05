@@ -1,11 +1,23 @@
 {
-  "positions": {},
+  "positions": {
+    "LTC/USDT:USDT": {
+      "side": "short",
+      "entry": 43.51,
+      "sl": 44.57121037442935,
+      "tp1": 41.91818443835597,
+      "tp2": 40.326368876711946,
+      "risk_pct": 2.4390033887137457,
+      "rsi": 49.05712509186151,
+      "tp1_hit": false,
+      "opened": 1796471253.5248263
+    }
+  },
   "last_signal": {
     "DOGE/USDT:USDT": 1795838376.9641175,
     "BNB/USDT:USDT": 1796391281.0911036,
     "ADA/USDT:USDT": 1795913495.571151,
     "LINK/USDT:USDT": 1795913497.2753413,
-    "LTC/USDT:USDT": 1796391286.083911,
+    "LTC/USDT:USDT": 1796471253.5248282,
     "TRX/USDT:USDT": 1796391287.0975728
   }
 }
