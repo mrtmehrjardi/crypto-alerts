@@ -1,8 +1,20 @@
 {
-  "positions": {},
+  "positions": {
+    "BNB/USDT:USDT": {
+      "side": "short",
+      "entry": 564.08,
+      "sl": 576.0250448738567,
+      "tp1": 546.162432689215,
+      "tp2": 528.2448653784301,
+      "risk_pct": 2.117615386799152,
+      "rsi": 49.26530816606027,
+      "tp1_hit": false,
+      "opened": 1796578926.9118092
+    }
+  },
   "last_signal": {
     "DOGE/USDT:USDT": 1795838376.9641175,
-    "BNB/USDT:USDT": 1796391281.0911036,
+    "BNB/USDT:USDT": 1796578926.911811,
     "ADA/USDT:USDT": 1795913495.571151,
     "LINK/USDT:USDT": 1795913497.2753413,
     "LTC/USDT:USDT": 1796471253.5248282,
