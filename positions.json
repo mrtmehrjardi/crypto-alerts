@@ -1,17 +1,5 @@
 {
-  "positions": {
-    "SOL/USDT:USDT": {
-      "side": "short",
-      "entry": 66.615,
-      "sl": 66.615,
-      "tp1": 62.83352999806653,
-      "tp2": 59.05205999613307,
-      "risk_pct": 3.784402914191963,
-      "rsi": 42.70968882177229,
-      "tp1_hit": true,
-      "opened": 1796747866.626934
-    }
-  },
+  "positions": {},
   "last_signal": {
     "DOGE/USDT:USDT": 1795838376.9641175,
     "BNB/USDT:USDT": 1796578926.911811,
